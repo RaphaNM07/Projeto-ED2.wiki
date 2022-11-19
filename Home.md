@@ -1,4 +1,4 @@
-# **Welcome to the Projeto-ED2 wiki!**
+# **Sejam bem-vindos a wiki do nosso Projeto-ED2!**
 Aqui nós iremos falar sobre as informações do nosso projeto
 ## Objetivo do trabalho
 O nosso objetivo com esse trabalho é analisar os dados do Datatran de 2020 a respeito de acidentes nas rodovias brasileiras, focando no estado do Rio de Janeiro, e montar um grafo correlacionando esses acidentes.
