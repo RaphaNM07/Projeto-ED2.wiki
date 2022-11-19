@@ -1,6 +1,8 @@
 # **Welcome to the Projeto-ED2 wiki!**
 Aqui nós iremos falar sobre as informações do nosso projeto
 ## Objetivo do trabalho
-Nós escolhemos analisar os dados do datatran de 2020 a respeito de acidentes nas rodovias brasileiras, focando no estado do Rio de Janeiro, e montar um grafo correlacionando esses acidentes. Entendemos que um estudo sobre esse tema, é importante para descobrir as principais vias que ocorrem acidentes no Rio de Janeiro e com isso, tentar diminuir esses problemas.
+O nosso objetivo com esse trabalho é analisar os dados do Datatran de 2020 a respeito de acidentes nas rodovias brasileiras, focando no estado do Rio de Janeiro, e montar um grafo correlacionando esses acidentes.
 ## Justificativa do projeto
-
+Entendemos que um estudo focado nesse tema, é importante para descobrir quais são as principais vias que ocorrem acidentes no Rio de Janeiro e com isso, tentar diminuir esses problemas, através de uma análise.
+## Necessidade
+Acreditamos que a necessidade principal desse projeto é entender os acidentes que acontecem no estado do Rio de Janeiro, e também acreditamos que é necessário ter uma análise desse tema em nível acadêmico, pois muitas das notícias que aparecem sobre os acidentes nas rodovias, apenas mostram acidentes muito graves invés de cobrir os diversos tipos de acidentes que podem ocorrer.
